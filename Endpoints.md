@@ -297,3 +297,25 @@ Response: <br>
   "rosterID": "ros01"
 }
 ```
+
+8) Requests:
+* **/users** <br>
+Response (for testing purpose): <br>
+```json
+[
+  {
+    "id": "sadfa234sda",
+    "name": "Vasya",
+    "email": "vasya@mail.com",
+    "password": "1234435",
+    "role": "scorekeeper"
+  },
+  {
+    "id": "ghjnfjhsaasd",
+    "name": "Kolya",
+    "email": "kolya@mail.com",
+    "password": "567238",
+    "role": "admin"
+  }
+]
+```
