@@ -35,10 +35,10 @@ Response:<br>
 2) Requests:
 * **GET /games**: <br>
 Response: [Array of games] <br>
-* **GET /games/3564gfdfg**<br>
+* **GET /games/game001**<br>
 Response: <br>
 `{` <br>
-  `"id": "3564gfdfg",`<br>
+  `"id": "game001",`<br>
   `"tournamentID": "sdsrd0-8sdfg098xcv0b-vcbn9",`<br>
   `"logID": "log001",`<br>
   `"ownerID": "sadfa234sda",`<br>
@@ -95,17 +95,17 @@ Response: <br>
   `"isTimeOn": false`<br>
 `}`<br>
 
-* **PUT /games/3564gfdfg**<br>
+* **PUT /games/game001**<br>
 [Should include body with the same data from previouse get request]
 
 
 3) Requests:
 * **/teams** <br>
 Response: [Array of teams] <br>
-* **/teams/01**<br>
+* **/teams/team01**<br>
 Response: <br>
 `{`<br>
-  `"id": "01",`<br>
+  `"id": "team01",`<br>
   `"name": "РеалФайв",`<br>
   `"players": 5,`<br>
   `"games": 4,`<br>
