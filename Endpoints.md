@@ -10,8 +10,8 @@ Response:<br>
 
 ```json
 {
-  "id": "tournament001",
-  "name": "Лорд Новгород 2019",
+"id": "tournament001",
+"name": "Лорд Новгород 2019",
 "country": "Россия",
 "place": "Великий Новгород",
 "dateStart": "15-02-2019",
@@ -142,76 +142,84 @@ Response: <br>
 Response: [Array of logs] <br>
 * **/logs/log004**<br>
 Response: <br>
-`{` <br>
-  `"id": "log004",`<br>
-  `"list": [`<br>
-    `{`<br>
-      `"id": "31af1d2d-48e3-4c52-a508-7fb2c7533660",`<br>
-      `"type": "TIME_START",`<br>
-      `"team": "TEAM_TWO",`<br>
-      `"time": "1",`<br>
-      `"playerGoal": "",`<br>
-      `"playerAssist": "",`<br>
-      `"currScoreTeamOne": 0,`<br>
-      `"currScoreTeamTwo": 0,`<br>
-      `"gameSnapshot": {`<br>
-        `"id": "234wefwed3gtttttt",`<br>
-        `"tournamentID": "sdsrd0-8sdfg098xcv0b-vcbn9",`<br>
-        `"logID": "log004",`<br>
-        `"ownerID": "sadfa234sda",`<br>
-        `"teamOneID": "06",`<br>
-        `"teamTwoID": "07",`<br>
-        `"inProgress": false,`<br>
-        `"isFinished": false,`<br>
-        `"offense": "TEAM_TWO",`<br>
-        `"win": -1,`<br>
-        `"teamOneScore": 0,`<br>
-        `"teamTwoScore": 0,`<br>
-        `"codeOne": "C2",`<br>
-        `"codeTwo": "C4",`<br>
-        `"teamOneTurnovers": 0,`<br>
-        `"teamTwoTurnovers": 0,`<br>
-        `"fullTimeDuration": 0,`<br>
-        `"teamOneOffenceDuration": 0,`<br>
-        `"teamTwoOffenceDuration": 0,`<br>
-        `"SotgTeamOne": [`<br>
-          `-1`<br>
-        `],`<br>
-        `"SotgTeamTwo": [`<br>
-          `-1`<br>
-        `],`<br>
-        `"SotgCommentsTeamOne": "",`<br>
-        `"SotgCommentsTeamTwo": "",`<br>
-        `"passesTeamOne": 0,`<br>
-        `"passesTeamTwo": 0,`<br>
-        `"takenTimeOutsTeamOne": [`<br>
-        `],`<br>
-        `"takenTimeOutsTeamTwo": [`<br>          
-        `],`<br>
-        `"takenSotgTimeOutsTeamOne": [`<br>          
-        `],`<br>
-        `"takenSotgTimeOutsTeamTwo": [`<br>          
-        `],`<br>
-        `"injuryStoppageTeamOne": 0,`<br>
-        `"injuryStoppageTeamTwo": 0,`<br>
-        `"otherCallsTeamOne": 0,`<br>
-        `"otherCallsTeamTwo": 0,`<br>
-        `"others": [`<br>          
-        `],`<br>
-        `"shouldUpload": false,`<br>
-        `"shouldReload": false,`<br>
-        `"shouldSetTimer": false,`<br>
-        `"isUploading": false,`<br>
-        `"date": "1543909942020",`<br>
-        `"timeStart": "9:00",`<br>
-        `"timePassed": 0,`<br>
-        `"statisticID": "gs0003",`<br>
-        `"rosterID": "ros03",`<br>
-        `"isPull": true,`<br>
-        `"isTimeOn": false`<br>
-    `}`<br>
-`]`<br>
-`}`<br>
+```json
+{
+  "id": "log004",
+  "list": [
+    {
+      "id": "31af1d2d-48e3-4c52-a508-7fb2c7533660",
+      "type": "TIME_START",
+      "team": "TEAM_TWO",
+      "time": "1",
+      "playerGoal": "",
+      "playerAssist": "",
+      "currScoreTeamOne": 0,
+      "currScoreTeamTwo": 0,
+      "gameSnapshot": {
+        "id": "234wefwed3gtttttt",
+        "tournamentID": "sdsrd0-8sdfg098xcv0b-vcbn9",
+        "logID": "log004",
+        "ownerID": "sadfa234sda",
+        "teamOneID": "06",
+        "teamTwoID": "07",
+        "inProgress": false,
+        "isFinished": false,
+        "offense": "TEAM_TWO",
+        "win": -1,
+        "teamOneScore": 0,
+        "teamTwoScore": 0,
+        "codeOne": "C2",
+        "codeTwo": "C4",
+        "teamOneTurnovers": 0,
+        "teamTwoTurnovers": 0,
+        "fullTimeDuration": 0,
+        "teamOneOffenceDuration": 0,
+        "teamTwoOffenceDuration": 0,
+        "SotgTeamOne": [
+          -1
+        ],
+        "SotgTeamTwo": [
+          -1
+        ],
+        "SotgCommentsTeamOne": "",
+        "SotgCommentsTeamTwo": "",
+        "passesTeamOne": 0,
+        "passesTeamTwo": 0,
+        "takenTimeOutsTeamOne": [
+          
+        ],
+        "takenTimeOutsTeamTwo": [
+          
+        ],
+        "takenSotgTimeOutsTeamOne": [
+          
+        ],
+        "takenSotgTimeOutsTeamTwo": [
+          
+        ],
+        "injuryStoppageTeamOne": 0,
+        "injuryStoppageTeamTwo": 0,
+        "otherCallsTeamOne": 0,
+        "otherCallsTeamTwo": 0,
+        "others": [
+          
+        ],
+        "shouldUpload": false,
+        "shouldReload": false,
+        "shouldSetTimer": false,
+        "isUploading": false,
+        "date": "1543909942020",
+        "timeStart": "9:00",
+        "timePassed": 0,
+        "statisticID": "gs0003",
+        "rosterID": "ros03",
+        "isPull": true,
+        "isTimeOn": false
+      }
+    }
+  ]
+}
+```
 
 * **PUT /logs/log004**<br>
 [Should include body with the same data from previouse get request]
