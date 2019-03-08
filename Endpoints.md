@@ -7,29 +7,32 @@ Welcome to the ultimate_stats wiki!
 Response: [Array of tournaments] <br>
 * **GET /tournaments/tournament001**: <br>
 Response:<br>
-`{`<br>
-`  "id": "tournament001",` <br>
-  `"name": "Лорд Новгород 2019",`<br>
-  `"country": "Россия",`<br>
-  `"place": "Великий Новгород",`<br>
-  `"dateStart": "15-02-2019",`<br>
-  `"dateEnd": "17-02-2019",`<br>
-  `"covering": "Паркет",`<br>
-  `"format": "5х5",`<br>
-  `"games": "112",`<br>
-  `"teams": "44",`<br>
-  `"teamsList": [`<br>
-    `"01",`<br>
-    `"02",`<br>
-    `"03",`<br>
-    `"04"`<br>
-  `],`<br>
-  `"divisions": [`<br>
-    `"Открытый",`<br>
-    `"Женский"`<br>
-  `],`<br>
-  `"ownerId": "sadfa234sda"`<br>
-`}`<br>
+
+```json
+{
+"id": "tournament001",
+"name": "Лорд Новгород 2019",
+"country": "Россия",
+"place": "Великий Новгород",
+"dateStart": "15-02-2019",
+"dateEnd": "17-02-2019",
+"covering": "Паркет",
+"format": "5х5",
+"games": "112",
+"teams": "44",
+"teamsList": [
+"01",
+"02",
+"03",
+"04"
+],
+"divisions": [
+"Открытый",
+"Женский"
+],
+"ownerId": "sadfa234sda"
+}
+```
 
 
 2) Requests:
