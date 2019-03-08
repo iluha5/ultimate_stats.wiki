@@ -113,35 +113,39 @@ Response: <br>
 Response: [Array of teams] <br>
 * **/teams/team01**<br>
 Response: <br>
-`{`<br>
-  `"id": "team01",`<br>
-  `"name": "РеалФайв",`<br>
-  `"players": 5,`<br>
-  `"games": 4,`<br>
-  `"rosterID": "ros01"`<br>
-`}`<br>
+```json
+{
+  "id": "01",
+  "name": "РеалФайв",
+  "players": 5,
+  "games": 4,
+  "rosterID": "ros01"
+}
+```
 
 4) Requests:
 * **/players** <br>
 Response: [Array of players] <br>
 * **/players/r0001**<br>
 Response: <br>
-`{` <br>
-  `"id": "r0001",`<br>
-  `"firstName": "Александр",`<br>
-  `"secondName": "Кацнельсон",`<br>
-  `"patronymic": "",`<br>
-  `"dateOfBirth": "03-02-1988",`<br>
-  `"g175": "",`<br>
-  `"vk": "",`<br>
-  `"fb": "",`<br>
-  `"email": "",`<br>
-  `"avatar": "",`<br>
-  `"isCaptian": true,`<br>
-  `"isCoach": false,`<br>
-  `"isSotgCaptain": false,`<br>
-  `"description": ""`<br>
-`}`<br>
+```json
+{
+  "id": "r0001",
+  "firstName": "Александр",
+  "secondName": "Кацнельсон",
+  "patronymic": "",
+  "dateOfBirth": "03-02-1988",
+  "g175": "",
+  "vk": "",
+  "fb": "",
+  "email": "",
+  "avatar": "",
+  "isCaptian": true,
+  "isCoach": false,
+  "isSotgCaptain": false,
+  "description": ""
+}
+```
 
 5) Requests:
 * **/logs** <br>
@@ -235,39 +239,61 @@ Response: <br>
 Response: [Array of teams] <br>
 * **/rosters/ros01**<br>
 Response: <br>
-`{` <br>
-`"id": "ros01",`<br>
-`"players": [`<br>
-`{`<br>
-`"id": "r0001",`<br>
-`"num": 4`<br>
-`},`<br>
-`{`<br>
-`"id": "r0002",`<br>
-`"num": 5`<br>
-`},`<br>
-`{`<br>
-`"id": "r0003",`<br>
-`"num": 23`<br>
-`},`<br>
-`{`<br>
-`"id": "r0004",`<br>
-`"num": 16`<br>
-`}`<br>
-`]`<br>
-`}`<br>
+```json
+{
+  "id": "ros01",
+  "players": [
+    {
+      "id": "r0001",
+      "num": 4
+    },
+    {
+      "id": "r0002",
+      "num": 5
+    },
+    {
+      "id": "r0003",
+      "num": 23
+    },
+    {
+      "id": "r0004",
+      "num": 16
+    },
+    {
+      "id": "r0005",
+      "num": 3
+    },
+    {
+      "id": "r0006",
+      "num": 1
+    },
+    {
+      "id": "r0007",
+      "num": 89
+    },
+    {
+      "id": "r0009",
+      "num": 89
+    },
+    {
+      "id": "r0008",
+      "num": 99
+    }
+  ]
+}
+```
 
 7) Requests:
 * **/teams** <br>
 Response: [Array of teams] <br>
 * **/teams/01**<br>
 Response: <br>
-`{`<br>
-  `"id": "01",`<br>
-  `"name": "РеалФайв",`<br>
-  `"players": 5,`<br>
-  `"games": 4,`<br>
-  `"rosterID": "ros01"`<br>
-`}`<br>
-
-
+```json
+{
+  "id": "01",
+  "name": "РеалФайв",
+  "players": 5,
+  "games": 4,
+  "rosterID": "ros01"
+}
+```
