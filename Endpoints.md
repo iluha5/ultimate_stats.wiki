@@ -10,27 +10,27 @@ Response:<br>
 
 ```json
 {
-"id": "tournament001",
-"name": "Лорд Новгород 2019",
-"country": "Россия",
-"place": "Великий Новгород",
-"dateStart": "15-02-2019",
-"dateEnd": "17-02-2019",
-"covering": "Паркет",
-"format": "5х5",
-"games": "112",
-"teams": "44",
-"teamsList": [
-"01",
-"02",
-"03",
-"04"
-],
-"divisions": [
-"Открытый",
-"Женский"
-],
-"ownerId": "sadfa234sda"
+  "id": "tournament001",
+  "name": "Лорд Новгород 2019",
+  "country": "Россия",
+  "place": "Великий Новгород",
+  "dateStart": "15-02-2019",
+  "dateEnd": "17-02-2019",
+  "covering": "Паркет",
+  "format": "5х5",
+  "games": "112",
+  "teams": "44",
+  "teamsList": [
+    "01",
+    "02",
+    "03",
+    "04"
+  ],
+  "divisions": [
+    "Открытый",
+    "Женский"
+  ],
+  "ownerId": "sadfa234sda"
 }
 ```
 
@@ -40,63 +40,69 @@ Response:<br>
 Response: [Array of games] <br>
 * **GET /games/game001**<br>
 Response: <br>
-`{` <br>
-  `"id": "game001",`<br>
-  `"tournamentID": "sdsrd0-8sdfg098xcv0b-vcbn9",`<br>
-  `"logID": "log001",`<br>
-  `"ownerID": "sadfa234sda",`<br>
-  `"teamOneID": "01",`<br>
-  `"teamTwoID": "02",`<br>
-  `"inProgress": false,`<br>
-  `"isFinished": true,`<br>
-  `"offense": "TEAM_TWO",`<br>
-  `"win": "TEAM_ONE",`<br>
-  `"teamOneScore": 4,`<br>
-  `"teamTwoScore": 3,`<br>
-  `"codeOne": "C1",`<br>
-  `"codeTwo": "C3",`<br>
-  `"teamOneTurnovers": 1,`<br>
-  `"teamTwoTurnovers": 1,`<br>
-  `"fullTimeDuration": 0,`<br>
-  `"teamOneOffenceDuration": 0,`<br>
-  `"teamTwoOffenceDuration": 0,`<br>
-  `"SotgTeamOne": [`<br>
-    `-1`<br>
-  `],`<br>
-  `"SotgTeamTwo": [`<br>
-    `-1`<br>
-  `],`<br>
-  `"SotgCommentsTeamOne": "",`<br>
-  `"SotgCommentsTeamTwo": "",`<br>
-  `"passesTeamOne": 11,`<br>
-  `"passesTeamTwo": 9,`<br>
-  `"takenTimeOutsTeamOne": [`<br>
-  `],`<br>
-  `"takenTimeOutsTeamTwo": [`<br>    
-  `],`<br>
-  `"takenSotgTimeOutsTeamOne": [`<br>
-    `"2430"`<br>
-  `],`<br>
-  `"takenSotgTimeOutsTeamTwo": [`<br>    
-  `],`<br>
-  `"injuryStoppageTeamOne": 0,`<br>
-  `"injuryStoppageTeamTwo": 0,`<br>
-  `"otherCallsTeamOne": 1,`<br>
-  `"otherCallsTeamTwo": 0,`<br>
-  `"others": [`<br>    
-  `],`<br>
-  `"shouldUpload": false,`<br>
-  `"shouldReload": false,`<br>
-  `"shouldSetTimer": true,`<br>
-  `"isUploading": false,`<br>
-  `"date": "1553929932020",`<br>
-  `"timeStart": "9:00",`<br>
-  `"timePassed": 2726,`<br>
-  `"statisticID": "gs0001",`<br>
-  `"rosterID": "ros01",`<br>
-  `"isPull": false,`<br>
-  `"isTimeOn": false`<br>
-`}`<br>
+```json
+{
+  "id": "game001",
+  "tournamentID": "tournament001",
+  "logID": "log001",
+  "ownerID": "sadfa234sda",
+  "teamOneID": "01",
+  "teamTwoID": "02",
+  "inProgress": false,
+  "isFinished": true,
+  "offense": "TEAM_TWO",
+  "win": "TEAM_ONE",
+  "teamOneScore": 4,
+  "teamTwoScore": 3,
+  "codeOne": "C1",
+  "codeTwo": "C3",
+  "teamOneTurnovers": 1,
+  "teamTwoTurnovers": 1,
+  "fullTimeDuration": 0,
+  "teamOneOffenceDuration": 0,
+  "teamTwoOffenceDuration": 0,
+  "SotgTeamOne": [
+    -1
+  ],
+  "SotgTeamTwo": [
+    -1
+  ],
+  "SotgCommentsTeamOne": "",
+  "SotgCommentsTeamTwo": "",
+  "passesTeamOne": 11,
+  "passesTeamTwo": 9,
+  "takenTimeOutsTeamOne": [
+    
+  ],
+  "takenTimeOutsTeamTwo": [
+    
+  ],
+  "takenSotgTimeOutsTeamOne": [
+    "2430"
+  ],
+  "takenSotgTimeOutsTeamTwo": [
+    
+  ],
+  "injuryStoppageTeamOne": 0,
+  "injuryStoppageTeamTwo": 0,
+  "otherCallsTeamOne": 1,
+  "otherCallsTeamTwo": 0,
+  "others": [
+    
+  ],
+  "shouldUpload": false,
+  "shouldReload": false,
+  "shouldSetTimer": true,
+  "isUploading": false,
+  "date": "1553929932020",
+  "timeStart": "9:00",
+  "timePassed": 2726,
+  "statisticID": "gs0001",
+  "rosterID": "ros01",
+  "isPull": false,
+  "isTimeOn": false
+}
+```
 
 * **PUT /games/game001**<br>
 [Should include body with the same data from previouse get request]
