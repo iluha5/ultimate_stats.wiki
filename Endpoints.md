@@ -137,7 +137,7 @@ Response: <br>
 5) Requests:
 * **/logs** <br>
 Response: [Array of logs] <br>
-* **/logs/log002**<br>
+* **/logs/log004**<br>
 Response: <br>
 `{` <br>
   `"id": "log004",`<br>
@@ -206,8 +206,51 @@ Response: <br>
         `"rosterID": "ros03",`<br>
         `"isPull": true,`<br>
         `"isTimeOn": false`<br>
-      `}`<br>
     `}`<br>
 `]`<br>
 `}`<br>
+
+* **PUT /logs/log004**<br>
+[Should include body with the same data from previouse get request]
+
+6) Requests:
+* **/rosters** <br>
+Response: [Array of teams] <br>
+* **/rosters/ros01**<br>
+Response: <br>
+`{` <br>
+`"id": "ros01",`<br>
+`"players": [`<br>
+`{`<br>
+`"id": "r0001",`<br>
+`"num": 4`<br>
+`},`<br>
+`{`<br>
+`"id": "r0002",`<br>
+`"num": 5`<br>
+`},`<br>
+`{`<br>
+`"id": "r0003",`<br>
+`"num": 23`<br>
+`},`<br>
+`{`<br>
+`"id": "r0004",`<br>
+`"num": 16`<br>
+`}`<br>
+`]`<br>
+`}`<br>
+
+7) Requests:
+* **/teams** <br>
+Response: [Array of teams] <br>
+* **/teams/01**<br>
+Response: <br>
+`{`<br>
+  `"id": "01",`<br>
+  `"name": "РеалФайв",`<br>
+  `"players": 5,`<br>
+  `"games": 4,`<br>
+  `"rosterID": "ros01"`<br>
+`}`<br>
+
 
