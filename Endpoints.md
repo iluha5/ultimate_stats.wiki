@@ -10,8 +10,8 @@ Response:<br>
 
 ```json
 {
-"id": "tournament001",
-"name": "Лорд Новгород 2019",
+  "id": "tournament001",
+  "name": "Лорд Новгород 2019",
 "country": "Россия",
 "place": "Великий Новгород",
 "dateStart": "15-02-2019",
